@@ -35,5 +35,5 @@ tracing-subscriber.workspace = true
 bytes.workspace = true
 
 # Flutter Rust Bridge
-flutter_rust_bridge = "=2.11.1"
+flutter_rust_bridge = "=2.12.0"
 
