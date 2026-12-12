@@ -25,6 +25,6 @@ thiserror.workspace = true
 
 # Other
 bytes.workspace = true
-base64 = "0.22"
+base64 = "0.23"
 
 
